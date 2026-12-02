@@ -1,0 +1,25 @@
+{
+  "id": "/",
+  "name": "Raíces Accesorios",
+  "short_name": "Raíces",
+  "description": "Accesorios artesanales mexicanos hechos a mano.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F1E5",
+  "theme_color": "#A6533C",
+  "icons": [
+    {
+      "src": "/images/icon-192-new.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-512-new.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

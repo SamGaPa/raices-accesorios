@@ -1,56 +1,28 @@
-# Welcome to your Expo app 👋
+# Raíces Accesorios
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación Web Progresiva para explorar accesorios artesanales mexicanos. Proyecto escolar desarrollado con Expo, React Native Web, Expo Router y TypeScript.
 
-## Get started
+## Características
 
-1. Install dependencies
+- Diseño adaptable para dispositivos móviles y escritorio.
+- Catálogo funcional que consulta una API pública de productos.
+- Precios mostrados como referencia en pesos mexicanos.
+- Estados de carga, error y reintento para la consulta del catálogo.
+- Manifest, iconos y Service Worker para instalación como PWA y disponibilidad básica sin conexión.
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Ejecutar localmente
 
 ```bash
-npm run reset-project
+npm install
+npx expo start --web
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Abre la dirección que indique Expo, normalmente `http://localhost:8081`.
 
-### Other setup steps
+## API utilizada
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+El catálogo consulta [DummyJSON Products](https://dummyjson.com/docs/products), una API pública de demostración. No se utilizan cuentas, pagos ni base de datos.
 
-## Learn more
+## Verificación PWA
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+En Chrome o Edge, abre las herramientas de desarrollo y revisa **Application → Service Workers**. Ahí debe mostrarse activo `sw.js`; desde la barra de direcciones también estará disponible la opción de instalar la aplicación.
